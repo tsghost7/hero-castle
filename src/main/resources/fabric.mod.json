@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "herocastle",
+  "version": "${version}",
+  "name": "Hero Castle",
+  "description": "A castle, NPCs with dialogue, and a wand with superpowers.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.herocastle.HeroCastleMod"] },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
